@@ -10,7 +10,7 @@
  - Indentation should be 2 spaces.  No TABS should be used (they render differently in different editors)
  - All filepath slashes should be unix style (/) as these can be used in all operating systems
 
-** Recommended Standards **
+** Recommended Standards**
  - Avoid spaces around equal signs - (var1=x & var2=y) is more concise than (var1 = x & var2 = y)
  
 **FOLDERS**
@@ -19,6 +19,4 @@ Macros are categorised as follows:
  - windows:  Windows specific macros
 
 **DOCUMENTATION**
- - Follows javadoc syntax
- - Should list any dependencies on non-shipped macros
- - Should list the earliest version of SAS that it is compatible with (@version)
+The macro header comments should follow the guidance on the following page:  https://github.com/sashub/macro/wiki/Documentation
